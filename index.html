@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPIDER Pages | Next-Gen Static Hosting</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background FX -->
+    <div class="bg-grid"></div>
+    <div class="ambient-glow"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top backdrop-blur border-bottom border-white border-opacity-10 py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <i class="bi bi-cpu-fill text-info me-2 fs-4"></i> 
+                <span class="tracking-wide">XPIDER</span><span class="text-info ms-1">PAGES</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-lg-4 align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Platform</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-glow px-4 py-2 rounded-pill fw-bold" href="#">Deploy Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="d-flex align-items-center min-vh-100 pt-5">
+        <div class="container pt-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="d-inline-flex align-items-center border border-info border-opacity-25 bg-info bg-opacity-10 rounded-pill px-3 py-1 mb-4">
+                        <span class="badge bg-info text-dark rounded-pill me-2">NEW</span>
+                        <span class="small text-info fw-bold">Cloudflare Edge Integration v2.0</span>
+                    </div>
+                    <h1 class="display-3 fw-bold mb-4 lh-tight">
+                        Deploy Static Sites <br>
+                        <span class="text-gradient">At Light Speed.</span>
+                    </h1>
+                    <p class="lead text-secondary mb-5 pe-lg-5">
+                        The developer-first platform for hosting HTML, React, and Vue projects. 
+                        Global CDN, automatic SSL, and Git deployments out of the box.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+                        <button class="btn btn-glow btn-lg px-5 py-3 rounded-4 fw-bold">
+                            <i class="bi bi-rocket-takeoff-fill me-2"></i>Start Building
+                        </button>
+                        <button class="btn btn-outline-light btn-lg px-5 py-3 rounded-4 fw-bold">
+                            View Documentation
+                        </button>
+                    </div>
+                    
+                    <div class="mt-5 pt-4 d-flex gap-4 opacity-50 justify-content-center justify-content-lg-start grayscale-hover">
+                        <i class="bi bi-github fs-4" title="GitHub"></i>
+                        <i class="bi bi-gitlab fs-4" title="GitLab"></i>
+                        <i class="bi bi-bitbucket fs-4" title="Bitbucket"></i>
+                        <div class="border-start border-secondary mx-2"></div>
+                        <i class="bi bi-google fs-4" title="Google Cloud"></i>
+                        <i class="bi bi-microsoft fs-4" title="Azure"></i>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="terminal-window floating-element">
+                        <div class="terminal-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <div class="ms-3 text-muted x-small opacity-50">bash — 80x24</div>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="mb-2">
+                                <span class="text-success">user@xpider:~$</span> <span class="text-white">xpider create my-awesome-site</span>
+                            </div>
+                            <div class="mb-2 text-secondary">
+                                > Initializing project structure...<br>
+                                > Installing dependencies...<br>
+                                > Setup complete!
+                            </div>
+                            <div class="mb-2">
+                                <span class="text-success">user@xpider:~$</span> <span class="text-white">xpider deploy --global</span>
+                            </div>
+                            <div class="mb-2 text-info">
+                                🚀 Deploying to Edge Network...<br>
+                                🌍 Propagating to 285+ locations...<br>
+                                ✨ Success! Live at: <span class="text-decoration-underline">https://my-site.xpider.io</span>
+                            </div>
+                            <div>
+                                <span class="text-success">user@xpider:~$</span> <span class="typing-cursor"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Strip -->
+    <div class="border-top border-bottom border-white border-opacity-10 bg-black bg-opacity-50 backdrop-blur py-4">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-white mb-0">99.99%</h3>
+                    <small class="text-muted text-uppercase fw-bold">Uptime SLA</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-white mb-0">&lt;50ms</h3>
+                    <small class="text-muted text-uppercase fw-bold">Global Latency</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-white mb-0">285+</h3>
+                    <small class="text-muted text-uppercase fw-bold">Edge Locations</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-white mb-0">FREE</h3>
+                    <small class="text-muted text-uppercase fw-bold">SSL Certificates</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Grid -->
+    <section id="features" class="py-5 my-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-info fw-bold text-uppercase tracking-wide">Why XPIDER Pages?</h6>
+                <h2 class="display-5 fw-bold mb-3">Everything you need to <br>ship faster.</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-lightning-charge-fill fs-3 text-warning"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Instant Edge Delivery</h4>
+                        <p class="text-secondary small">Your content is cached and served from the nearest server to your user, ensuring lightning-fast load times globally.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-shield-check fs-3 text-success"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Enterprise Security</h4>
+                        <p class="text-secondary small">Built-in DDoS protection, automatic SSL/TLS encryption, and web application firewall rules enabled by default.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-git fs-3 text-danger"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Continuous Deployment</h4>
+                        <p class="text-secondary small">Just push to Git. We detect the changes, build your site, and deploy a new version automatically in seconds.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-hdd-network fs-3 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Serverless Functions</h4>
+                        <p class="text-secondary small">Extend your static site with backend logic using serverless functions without managing infrastructure.</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-bar-chart-fill fs-3 text-info"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Real-time Analytics</h4>
+                        <p class="text-secondary small">Gain insights into your traffic with privacy-focused analytics that don't compromise user data.</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="col-md-4">
+                    <div class="feature-card p-4 h-100 rounded-4">
+                        <div class="icon-box mb-4">
+                            <i class="bi bi-people-fill fs-3 text-light"></i>
+                        </div>
+                        <h4 class="fw-bold h5 text-white">Team Collaboration</h4>
+                        <p class="text-secondary small">Invite members, manage permissions, and preview deployments with unique URLs for every pull request.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4 border-top border-white border-opacity-10 bg-black">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand fw-bold d-flex align-items-center mb-3 text-decoration-none text-white" href="#">
+                        <i class="bi bi-cpu-fill text-info me-2 fs-5"></i> 
+                        <span>XPIDER</span>
+                    </a>
+                    <p class="text-secondary small mb-4">
+                        Empowering developers to build the future of the web. 
+                        Scalable, secure, and simple static hosting for modern teams.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-secondary hover-white"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-secondary hover-white"><i class="bi bi-github"></i></a>
+                        <a href="#" class="text-secondary hover-white"><i class="bi bi-discord"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2 offset-lg-1">
+                    <h6 class="text-white fw-bold mb-3">Product</h6>
+                    <ul class="list-unstyled text-secondary small d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Hosting</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Functions</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Database</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Storage</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled text-secondary small d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Documentation</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">API Reference</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Community</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled text-secondary small d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">About</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Careers</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Legal</a></li>
+                        <li><a href="#" class="text-decoration-none text-reset hover-white">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-white border-opacity-10 pt-4 text-center">
+                <p class="text-secondary x-small mb-0">© 2026 XPIDER Social Byte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
